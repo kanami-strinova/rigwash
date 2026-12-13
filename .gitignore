@@ -1,0 +1,11 @@
+.tools/
+__pycache__/
+*.egg-info/
+build/
+dist/
+*.vrm
+*.pmx
+.venv/
+.godot/
+*.uid
+*.rig.json

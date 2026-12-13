@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rigwash"
+version = "0.1.0"
+description = "Conservative PMX and VRM rig cleanup and physics import for Godot and Unity"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+rigwash = "rigwash.__main__:main"
+
+[tool.setuptools]
+packages = ["rigwash"]
+
+[tool.setuptools.package-data]
+rigwash = ["*.gd", "*.cs"]
